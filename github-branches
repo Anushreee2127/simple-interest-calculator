@@ -1,0 +1,8 @@
+$ git branch -vv
+* bug-fix-revert d22dea7 [origin/bug-fix-revert] Add curl output for PR #1
+  bug-fix-typo   b93b04f Fix typo in README.md
+  main           c769922 [origin/main] Add merge_branches output
+$ git branch -r
+  origin/HEAD -> origin/main
+  origin/bug-fix-revert
+  origin/main
