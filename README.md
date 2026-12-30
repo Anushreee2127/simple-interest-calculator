@@ -10,3 +10,4 @@ A simple interest calculator that computes interest based on principal, annual r
 
 ## Output:
 - simple interest = `p * t * r`
+ 
